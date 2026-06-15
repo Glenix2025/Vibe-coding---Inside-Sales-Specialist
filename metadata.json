@@ -1,0 +1,6 @@
+{
+  "name": "Job Application Tracker",
+  "description": "A clean, modern Progressive Web App (PWA) to track, manage, and automate your job applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
